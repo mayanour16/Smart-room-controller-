@@ -4,7 +4,7 @@ Simulation 24h d'un contrôleur intelligent de pièce (température et CO2, piè
 
 ## Binôme
 - kachroud maya nourhane 222231470513
--  benlaribi imen 
+-  Benlaribi Imene 222231318217
 
 ## Description du projet
 
